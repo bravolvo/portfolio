@@ -1,0 +1,8 @@
+# Old WordPress URLs -> new locations
+/wp-content/uploads/2026/03/Clovis_Wabila_CV_2026-03-13.pdf  /assets/Clovis_Wabila_CV.pdf  301
+/certifications  /#certifications  301
+/author/*  /blog/  301
+/category/*  /blog/  301
+/feed/*  /blog/  301
+/wp-admin/*  /  301
+/wp-login.php  /  301

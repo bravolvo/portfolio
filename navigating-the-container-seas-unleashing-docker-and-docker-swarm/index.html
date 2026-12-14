@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Navigating the Container Seas: Unleashing Docker and Docker Swarm | Clovis Wabila</title>
+<meta name="description" content="In this voyage, we’ll explore the magic of containerization, witness the rise of microservices, and delve into the orchestration symphony conducted by Docker Swarm.">
+<meta name="theme-color" content="#0f1923">
+<link rel="canonical" href="https://portfolio.clovis-12eleven.com/navigating-the-container-seas-unleashing-docker-and-docker-swarm/">
+<meta property="og:title" content="Navigating the Container Seas: Unleashing Docker and Docker Swarm | Clovis Wabila">
+<meta property="og:description" content="In this voyage, we’ll explore the magic of containerization, witness the rise of microservices, and delve into the orchestration symphony conducted by Docker Swarm.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://portfolio.clovis-12eleven.com/navigating-the-container-seas-unleashing-docker-and-docker-swarm/">
+<meta property="og:image" content="https://portfolio.clovis-12eleven.com/assets/img/pexels-photo-2528116.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<img class="fly" src="/assets/img/wings.png" alt="" aria-hidden="true" width="26" height="16">
+<header class="site-header">
+  <nav class="container nav" aria-label="Main">
+    <a class="brand" href="/"><img src="/assets/img/logo.png" alt="" width="40" height="40">Clovis Wabila</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">&#9776;</button>
+    <ul class="nav-links" id="nav-links"><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/#experience">Experience</a></li><li><a href="/#certifications">Certifications</a></li><li><a href="/services/">Services</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li><li><a class="btn" href="/assets/Clovis_Wabila_CV.pdf" download>Download CV</a></li></ul>
+  </nav>
+</header>
+<main id="main">
+
+<article class="article container">
+  <a class="back" href="/blog/">All articles</a>
+  <div class="meta">By Clovis Wabila, <time datetime="2024-04-15">April 15, 2024</time></div>
+  <h1>Navigating the Container Seas: Unleashing Docker and Docker Swarm</h1>
+  <img class="cover" src="/assets/img/pexels-photo-2528116.jpeg" alt="Laptop, phone and keyboard on a desk">
+  
+<p>In this voyage, we’ll explore the magic of containerization, witness the rise of microservices, and delve into the orchestration symphony conducted by Docker Swarm. 🚢🐳</p>
+<p>Prepare to set sail—where containers dance, services scale, and infrastructure becomes as fluid as the tides. Anchors aweigh! ⚓🌟</p>
+<h3>Key benefits of using Docker and Docker Swarm in enterprise environments</h3>
+<h4>Docker: Unleashing Container Magic</h4>
+<ol>
+<li><strong>Return on Investment (ROI)</strong>:<ul>
+<li>Docker dramatically reduces infrastructure resources, leading to cost savings.</li>
+<li>Smaller engineering teams can manage infrastructure more effectively.</li>
+<li>Training costs are offset by long-term gains.</li></ul></li>
+<li><strong>Standardization and Productivity</strong>:<ul>
+<li>Docker containers ensure consistency across development and release cycles.</li>
+<li>Standardized environments empower engineers to diagnose and fix bugs efficiently.</li>
+<li>More time for feature development, less time wasted on defects.</li></ul></li>
+<li><strong>CI/CD Efficiency</strong>:<ul>
+<li>Docker’s declarative approach enhances the reliability and efficiency of the CI/CD pipeline.</li>
+<li>Container images remain consistent throughout deployment steps, ensuring smooth transitions.</li></ul></li>
+<li><strong>Compatibility and Maintainability</strong>:<ul>
+<li>Docker simplifies compatibility across different systems.</li>
+<li>Maintenance becomes streamlined, thanks to standardized environments.</li></ul></li>
+<li><strong>Simplicity and Faster Configurations</strong>:<ul>
+<li>Docker’s ease of use accelerates adoption.</li>
+<li>Rapid container deployment means faster application scaling.</li></ul></li>
+<li><strong>Rapid Deployment</strong>:<ul>
+<li>Docker’s lightweight containers allow swift deployment across hosts.</li>
+<li>Scaling up or down is seamless, adapting to workload demands.</li></ul></li>
+<li><strong>Continuous Deployment and Testing</strong>:<ul>
+<li>Docker facilitates continuous integration and deployment.</li>
+<li>Test environments mirror production, reducing surprises during deployment.</li></ul></li>
+<li><strong>Multi-Cloud Platforms</strong>:<ul>
+<li>Docker’s portability enables deployment across various cloud providers.</li>
+<li>Flexibility to choose the best cloud environment for your needs.</li></ul></li>
+</ol>
+<h4>Docker Swarm: Orchestrating the Dance</h4>
+<ol>
+<li><strong>Cluster Management Integrated with Docker Engine</strong>:<ul>
+<li>Docker Swarm creates a cluster of Docker Engines, simplifying orchestration.</li>
+<li>No need for additional software—just use the Docker CLI.</li></ul></li>
+<li><strong>Decentralized Design</strong>:<ul>
+<li>Specialization handled at runtime, not deployment time.</li>
+<li>Build an entire swarm from a single disk image.</li></ul></li>
+<li><strong>Declarative Service Model</strong>:<ul>
+<li>Define desired states for services in your application stack.</li>
+<li>Efficiently diagnose and fix bugs within the application.</li></ul></li>
+<li><strong>Scaling</strong>:<ul>
+<li>Declare the number of tasks for each service.</li>
+<li>Swarm manager adapts, adding or removing tasks to maintain desired states.</li></ul></li>
+<li><strong>Desired State Reconciliation</strong>:<ul>
+<li>Swarm manager constantly monitors and reconciles differences.</li>
+<li>Automatic replacement of crashed replicas ensures high availability.</li></ul></li>
+<li><strong>Multi-Host Networking</strong>:<ul>
+<li>Specify overlay networks for services.</li>
+<li>Swarm assigns addresses to containers, simplifying communication.</li></ul></li>
+<li><strong>Service Discovery and Load Balancing</strong>:<ul>
+<li>Unique DNS names for each service.</li>
+<li>Load balancing and efficient distribution of containers.</li></ul></li>
+<li><strong>Secure by Default</strong>:<ul>
+<li>TLS mutual authentication and encryption for secure communications.</li></ul></li>
+</ol>
+<p>In the grand theater of enterprise IT, Docker and Docker Swarm take center stage, weaving spells of efficiency, scalability, and resilience. 🚀🐳✨</p>
+
+</article>
+<section class="closing">
+  <div class="container">
+    <img src="/assets/img/logo-full.png" alt="12Eleven: Not slothful in business" width="420" height="307" loading="lazy">
+    <h2>Tell me about your infrastructure</h2>
+    <p class="lead" style="margin-inline:auto">Available now for remote, full-time work with US time-zone overlap. Send a short note about what you need.</p>
+    <div class="hero-actions" style="justify-content:center"><a class="btn" href="/contact/">Send a message</a><a class="btn btn-line" href="/assets/Clovis_Wabila_CV.pdf" download>Download CV</a></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container foot">
+    <div>
+      <a class="brand" href="/" style="margin-bottom:14px"><img src="/assets/img/logo.png" alt="" width="40" height="40">Clovis Wabila</a>
+      <p>Senior DevOps and cloud engineer, Red Hat Certified Engineer. Linux, automation, HPC, OpenShift and AWS, delivered under the 12Eleven name.</p>
+      <div class="social"><a href="https://www.linkedin.com/in/clovis-wabila-vudinga-82a930163" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a><a href="https://github.com/bravolvo" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a><a href="https://x.com/bravolvo" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a><a href="https://www.facebook.com/vudinga.wabila" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.instagram.com/vudingaclovis" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a></div>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <ul><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/#experience">Experience</a></li><li><a href="/#certifications">Certifications</a></li><li><a href="/services/">Services</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li><li><a href="/offerings/">Offerings</a></li></ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:cvudinga@gmail.com">cvudinga@gmail.com</a></li>
+        <li><a href="tel:+23055040200">+230 5504 0200</a></li>
+        <li>Ebène, Mauritius</li>
+        <li><a href="https://rhtapps.redhat.com/verify?certId=210-008-694" target="_blank" rel="noopener">Red Hat ID 210-008-694</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container copy"><span>&copy; <span data-year>2026</span> Clovis Wabila, 12Eleven</span><span>Not slothful in business.</span></div>
+</footer>
+<button class="to-top" aria-label="Back to top"><img src="/assets/img/wings.png" alt="" width="28" height="18"></button>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
